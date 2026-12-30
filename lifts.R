@@ -25,25 +25,48 @@ lifts <- function(
   invisible(list(warm_up = c(20, warm_up_weights), lifts = lifts_weights))
 }
 
-round_to_loadable <- function(target, bar = 20) {
+# Round a target to the closest weight loadable from `plates` on the given bar
+# (assuming an unlimited supply of each plate). Works for any plate set by
+# computing every reachable per-side weight (in 0.25kg units) and picking the
+# total nearest the target.
+round_to_loadable <- function(
+  target,
+  bar = 20,
+  plates = c(20, 15, 10, 5, 2.5, 2, 1.5, 1.25, 1)
+) {
   if (target <= bar) {
     return(bar)
   }
   per_side <- (target - bar) / 2
-  if (per_side >= 3) {
-    return(bar + 2 * round(per_side * 4) / 4)
+  unit <- 0.25
+  plate_units <- unique(round(plates / unit))
+  plate_units <- plate_units[plate_units > 0]
+  max_units <- ceiling(per_side / unit) + max(plate_units)
+
+  # Unbounded knapsack: which per-side unit totals are reachable.
+  reachable <- logical(max_units + 1L)
+  reachable[1L] <- TRUE # index 1 == 0 units
+  for (pu in plate_units) {
+    for (u in pu:max_units) {
+      if (reachable[u - pu + 1L]) {
+        reachable[u + 1L] <- TRUE
+      }
+    }
   }
-  # Below 3kg per side, only specific values are achievable
-  achievable_ps <- c(0, 1, 1.25, 2, 2.25, 2.5, 3)
-  achievable_total <- bar + 2 * achievable_ps
-  achievable_total[which.min(abs(achievable_total - target))]
+
+  reachable_total <- bar + 2 * (which(reachable) - 1L) * unit
+  reachable_total[which.min(abs(reachable_total - target))]
 }
 
-plates_per_side <- function(total, bar = 20) {
+plates_per_side <- function(
+  total,
+  bar = 20,
+  plates = c(20, 15, 10, 5, 2.5, 2, 1.5, 1.25, 1)
+) {
   if (total <= bar) {
     return(numeric(0))
   }
-  available <- c(20, 15, 10, 5, 2.5, 2, 1.25, 1)
+  available <- sort(plates, decreasing = TRUE)
   target_units <- round((total - bar) / 2 * 4)
   plate_units <- round(available * 4)
 
@@ -81,7 +104,8 @@ comp_lifts <- function(
   warm_up_pct = c(0.5, 0.6, 0.725, 0.825),
   working_pct = c(0.9, 0.95, 1),
   warm_up_reps = c("10", "5-8", "3-4", "1-2", "1"),
-  bar = 20
+  bar = 20,
+  plates = c(20, 15, 10, 5, 2.5, 2, 1.5, 1.25, 1)
 ) {
   if (is.null(date)) {
     date <- as.character(Sys.Date())
@@ -119,8 +143,8 @@ comp_lifts <- function(
     add(sprintf("| 1 | — | %gkg | %s | — |", bar, warm_up_reps[1]))
 
     for (i in seq_along(warm_up_pct)) {
-      w <- round_to_loadable(target * warm_up_pct[i], bar)
-      p <- format_plates(plates_per_side(w, bar))
+      w <- round_to_loadable(target * warm_up_pct[i], bar, plates)
+      p <- format_plates(plates_per_side(w, bar, plates))
       add(sprintf(
         "| %d | %g%% | %gkg | %s | %s |",
         i + 1,
@@ -138,8 +162,8 @@ comp_lifts <- function(
     add("|-----|---|--------|-----------------|")
 
     for (i in seq_along(working_pct)) {
-      w <- round_to_loadable(target * working_pct[i], bar)
-      p <- format_plates(plates_per_side(w, bar))
+      w <- round_to_loadable(target * working_pct[i], bar, plates)
+      p <- format_plates(plates_per_side(w, bar, plates))
       add(sprintf("| %d | %g%% | %gkg | %s |", i, working_pct[i] * 100, w, p))
     }
 
@@ -158,4 +182,4 @@ lifts(44)
 lifts(100)
 
 # Markdown report with plate breakdowns for all lifts
-comp_lifts(squat = 72, bench = 44, deadlift = 100, date = "2026-06-28")
+comp_lifts(squat = 63, bench = 44, deadlift = 100, date = "2026-06-28")
