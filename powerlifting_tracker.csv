@@ -1235,3 +1235,17 @@ date,lift,set,reps,weight,note,cycle_day
 2026-08-12,squat,heavy_1,3,60,,21
 2026-08-12,squat,heavy_2,3,60,,21
 2026-08-12,squat,heavy_3,3,60,,21
+2026-08-26,benchpress,bar,10,15,,8
+2026-08-26,benchpress,light,8,22.5,,8
+2026-08-26,benchpress,moderate_6,6,30,,8
+2026-08-26,benchpress,moderate_3,3,35,,8
+2026-08-26,benchpress,heavy_1,3,40,,8
+2026-08-26,benchpress,heavy_2,2,40,failed 3rd rep,8
+2026-08-26,benchpress,heavy_3,2,40,failed 3rd rep,8
+2026-08-26,deadlift,bar,10,20,RDL,8
+2026-08-26,deadlift,light,8,40,,8
+2026-08-26,deadlift,moderate_6,6,55,,8
+2026-08-26,deadlift,moderate_3,3,60,pause,8
+2026-08-26,deadlift,heavy_1,3,70,pause,8
+2026-08-26,deadlift,heavy_2,3,80,pause,8
+2026-08-26,deadlift,heavy_3,3,80,pause,8

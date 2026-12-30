@@ -4,11 +4,11 @@ library(ragg)
 source("powerlifting_helpers.R")
 
 # TODO: update date
-date <- "2026-08-12"
+date <- "2026-08-26"
 
 # TODO: update start_date if needed
 # To keep track of effect of menstrual cycle on lifts
-start_date <- as.Date("2026-07-23")
+start_date <- as.Date("2026-08-19")
 cycle_day <- as.numeric(as.Date(date) - start_date) + 1
 
 # TODO: update weight and maybe reps and note
@@ -37,20 +37,20 @@ latest_lifts <- tibble::tribble(
 # fmt: skip
 latest_lifts <- tibble::tribble(
   ~lift,        ~set,      ~reps, ~weight, ~note,
-  "benchpress", "bar",       10L, 20,      NA, 
-  "benchpress", "light",      8L, 25,      NA, 
+  "benchpress", "bar",       10L, 15,      NA, 
+  "benchpress", "light",      8L, 22.5,    NA, 
   "benchpress", "moderate_6", 6L, 30,      NA, 
   "benchpress", "moderate_3", 3L, 35,      NA, 
   "benchpress", "heavy_1",    3L, 40,      NA,
-  "benchpress", "heavy_2",    3L, 40,      NA,
-  "benchpress", "heavy_3",    3L, 40,      NA,
+  "benchpress", "heavy_2",    2L, 40,      "failed 3rd rep",
+  "benchpress", "heavy_3",    2L, 40,      "failed 3rd rep",
   "deadlift",   "bar",       10L, 20,      "RDL", 
   "deadlift",   "light",      8L, 40,      NA, 
-  "deadlift",   "moderate_6", 6L, 50,      NA, 
+  "deadlift",   "moderate_6", 6L, 55,      NA, 
   "deadlift",   "moderate_3", 3L, 60,      "pause", 
   "deadlift",   "heavy_1",    3L, 70,      "pause",
-  "deadlift",   "heavy_2",    3L, 75,      "pause",
-  "deadlift",   "heavy_3",    3L, 75,      "pause"
+  "deadlift",   "heavy_2",    3L, 80,      "pause",
+  "deadlift",   "heavy_3",    3L, 80,      "pause"
 )
 
 # NOTE: WEEK 3: DEADLIFT AND SQUAT
