@@ -87,7 +87,7 @@ create_powerlifting_plot <- function(data) {
 save_powerlifting_plot <- function() {
   ggsave(
     "powerlifting_plot.png",
-    width = 9,
+    width = 10,
     height = 7,
     bg = "white",
     device = agg_png,
