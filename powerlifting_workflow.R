@@ -4,7 +4,7 @@ library(ragg)
 source("powerlifting_helpers.R")
 
 # TODO: update date
-date <- "2026-12-09"
+date <- "2026-12-16"
 
 # TODO: update start_date if needed
 # To keep track of effect of menstrual cycle on lifts
@@ -59,18 +59,18 @@ latest_lifts <- tibble::tribble(
   ~lift,      ~set,      ~reps, ~weight, ~note,
   "deadlift", "bar",       10L, 20,      "RDL", 
   "deadlift", "light",      8L, 40,      NA, 
-  "deadlift", "moderate_6", 6L, 60,      NA, 
+  "deadlift", "moderate_6", 6L, 60,      "feeling heavy today", 
   "deadlift", "moderate_3", 3L, 75,      NA, 
-  "deadlift", "heavy_1",    3L, 90,      "pb",
-  "deadlift", "heavy_2",    3L, 90,      "pb",
-  "deadlift", "heavy_3",    3L, 90,      "pb",
+  "deadlift", "heavy_1",    3L, 90,      NA,
+  "deadlift", "heavy_2",    3L, 90,      NA,
+  "deadlift", "heavy_3",    3L, 90,      NA,
   "squat",    "bar",       10L, 20,      NA, 
   "squat",    "light",      8L, 35,      NA, 
-  "squat",    "moderate_6", 6L, 42.5,    NA, 
-  "squat",    "moderate_3", 3L, 52.5,    NA, 
-  "squat",    "heavy_1",    3L, 60,      NA,
-  "squat",    "heavy_2",    3L, 62.5,    NA,
-  "squat",    "heavy_3",    3L, 62.5,    NA
+  "squat",    "moderate_6", 6L, 45,      NA, 
+  "squat",    "moderate_3", 3L, 45,      "tempo", 
+  "squat",    "heavy_1",    3L, 50,      "tempo",
+  "squat",    "heavy_2",    3L, 52.5,    "tempo",
+  "squat",    "heavy_3",    3L, 50,      "tempo"
 )
 
 # combine with previous data

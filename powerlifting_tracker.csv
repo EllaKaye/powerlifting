@@ -1361,3 +1361,17 @@ date,lift,set,reps,weight,note,cycle_day
 2026-12-09,deadlift,heavy_1,3,90,,13
 2026-12-09,deadlift,heavy_2,3,90,,13
 2026-12-09,deadlift,heavy_3,3,90,,13
+2026-12-16,deadlift,bar,10,20,RDL,20
+2026-12-16,deadlift,light,8,40,,20
+2026-12-16,deadlift,moderate_6,6,60,feeling heavy today,20
+2026-12-16,deadlift,moderate_3,3,75,,20
+2026-12-16,deadlift,heavy_1,3,90,,20
+2026-12-16,deadlift,heavy_2,3,90,,20
+2026-12-16,deadlift,heavy_3,3,90,,20
+2026-12-16,squat,bar,10,20,,20
+2026-12-16,squat,light,8,35,,20
+2026-12-16,squat,moderate_6,6,45,,20
+2026-12-16,squat,moderate_3,3,45,tempo,20
+2026-12-16,squat,heavy_1,3,50,tempo,20
+2026-12-16,squat,heavy_2,3,52.5,tempo,20
+2026-12-16,squat,heavy_3,3,50,tempo,20
