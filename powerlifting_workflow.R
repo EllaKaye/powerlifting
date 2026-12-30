@@ -47,10 +47,10 @@ latest_lifts <- tibble::tribble(
   "deadlift",   "bar",       10L, 20,      "RDL", 
   "deadlift",   "light",      8L, 40,      NA, 
   "deadlift",   "moderate_6", 6L, 55,      NA, 
-  "deadlift",   "moderate_3", 3L, 60,      "pause", 
-  "deadlift",   "heavy_1",    3L, 70,      "pause",
+  "deadlift",   "moderate_3", 3L, 70,      "pause", 
+  "deadlift",   "heavy_1",    3L, 80,      "pause",
   "deadlift",   "heavy_2",    3L, 80,      "pause",
-  "deadlift",   "heavy_3",    3L, 80,      "pause"
+  "deadlift",   "heavy_3",    3L, NA,      "pause"
 )
 
 # NOTE: WEEK 3: DEADLIFT AND SQUAT
