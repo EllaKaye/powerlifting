@@ -1263,3 +1263,17 @@ date,lift,set,reps,weight,note,cycle_day
 2026-09-16,deadlift,heavy_1,3,80,pause,2
 2026-09-16,deadlift,heavy_2,3,80,pause,2
 2026-09-16,deadlift,heavy_3,3,,pause,2
+2026-09-23,deadlift,bar,10,20,RDL,9
+2026-09-23,deadlift,light,8,40,,9
+2026-09-23,deadlift,moderate_6,6,55,,9
+2026-09-23,deadlift,moderate_3,3,70,pause,9
+2026-09-23,deadlift,heavy_1,3,80,pause,9
+2026-09-23,deadlift,heavy_2,3,85,pause,9
+2026-09-23,deadlift,heavy_3,8,85,negligible pause,9
+2026-09-23,squat,bar,10,20,,9
+2026-09-23,squat,light,8,35,,9
+2026-09-23,squat,moderate_6,6,45,,9
+2026-09-23,squat,moderate_3,3,55,,9
+2026-09-23,squat,heavy_1,3,60,missed depth,9
+2026-09-23,squat,heavy_2,3,60,,9
+2026-09-23,squat,heavy_3,3,60,missed depth,9
