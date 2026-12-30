@@ -49,9 +49,9 @@ create_powerlifting_plot <- function(data) {
       **<span style = 'color:#00D46A;'>light (8)</span>**, 
       **<span style = 'color:#D46A00;'>moderate (6)</span>**, 
       **<span style = 'color:#0000D4;'>moderate (3)</span>**, 
-      **<span style = 'color:#006AD4;'>heavy 1 (3)</span>**, 
-      **<span style = 'color:#6A00D4;'>heavy 2 (3)</span>**, 
-      **<span style = 'color:#D4006A;'>heavy 3 (3)</span>**",
+      **<span style = 'color:#006AD4;'>heavy (3)</span>**, 
+      **<span style = 'color:#6A00D4;'>heavy (3)</span>**, 
+      **<span style = 'color:#D4006A;'>heavy (3)</span>**",
       color = NULL
     ) +
     scale_color_manual(values = set_colours) +
