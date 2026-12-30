@@ -1375,3 +1375,17 @@ date,lift,set,reps,weight,note,cycle_day
 2026-12-16,squat,heavy_1,3,50,tempo,20
 2026-12-16,squat,heavy_2,3,52.5,tempo,20
 2026-12-16,squat,heavy_3,3,50,tempo,20
+2026-12-23,squat,bar,10,20,,27
+2026-12-23,squat,light,8,35,,27
+2026-12-23,squat,moderate_6,6,45,,27
+2026-12-23,squat,moderate_3,3,45,tempo,27
+2026-12-23,squat,heavy_1,3,50,tempo,27
+2026-12-23,squat,heavy_2,3,52.5,tempo,27
+2026-12-23,squat,heavy_3,3,55,tempo,27
+2026-12-23,benchpress,bar,10,20,,27
+2026-12-23,benchpress,light,8,25,,27
+2026-12-23,benchpress,moderate_6,6,30,,27
+2026-12-23,benchpress,moderate_3,3,35,,27
+2026-12-23,benchpress,heavy_1,2,40,failed 3rd rep,27
+2026-12-23,benchpress,heavy_2,2,40,"2nd rep a struggle, didn't try 3rd",27
+2026-12-23,benchpress,heavy_3,2,40,"2nd rep a struggle, didn't try 3rd",27
