@@ -1221,3 +1221,17 @@ date,lift,set,reps,weight,note,cycle_day
 2026-08-05,deadlift,heavy_1,3,70,pause,14
 2026-08-05,deadlift,heavy_2,3,75,pause,14
 2026-08-05,deadlift,heavy_3,3,75,pause,14
+2026-08-12,deadlift,bar,10,20,RDL,21
+2026-08-12,deadlift,light,8,40,,21
+2026-08-12,deadlift,moderate_6,6,55,,21
+2026-08-12,deadlift,moderate_3,3,70,pause,21
+2026-08-12,deadlift,heavy_1,3,80,pause,21
+2026-08-12,deadlift,heavy_2,3,80,pause,21
+2026-08-12,deadlift,heavy_3,8,80,pause,21
+2026-08-12,squat,bar,10,20,,21
+2026-08-12,squat,light,8,,,21
+2026-08-12,squat,moderate_6,6,40,,21
+2026-08-12,squat,moderate_3,3,50,,21
+2026-08-12,squat,heavy_1,3,60,,21
+2026-08-12,squat,heavy_2,3,60,,21
+2026-08-12,squat,heavy_3,3,60,,21
