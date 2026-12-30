@@ -4,43 +4,88 @@ library(ragg)
 source("powerlifting_helpers.R")
 
 # TODO: update date
-date <- "2025-12-28"
+date <- "2026-04-01"
 
 # TODO: update start_date if needed
 # To keep track of effect of menstrual cycle on lifts
-start_date <- as.Date("2025-12-08")
+start_date <- as.Date("2026-03-20")
 cycle_day <- as.numeric(as.Date(date) - start_date) + 1
 
 # TODO: update weight and maybe reps and note
+# CHECK: only one of the three
+# NOTE: WEEK 1: SQUAT AND BENCH
 # fmt: skip
 latest_lifts <- tibble::tribble(
-  ~lift, ~set, ~reps, ~weight, ~note,
-  "squat", "bar", 10L, 20, NA, 
-  "squat", "light", 8L, 40, NA, 
-  "squat", "medium", 6L, 50, NA, 
-  "squat", "heavy_1", 3L, 60, NA,
-  "squat", "heavy_2", 3L, 65, "missed depth on first couple of reps",
-  "squat", "heavy_3", 3L, 67.5, "missed depth on first couple of reps, but 3rd was satisfying!",
-  "benchpress", "bar", 10L, 20, "block", 
-  "benchpress", "light", 8L, NA, "short on time", 
-  "benchpress", "medium", 6L, 32.5, NA, 
-  "benchpress", "heavy_1", 3L, 40, "block",
-  "benchpress", "heavy_2", 3L, 40, "block",
-  "benchpress", "heavy_3", 2L, 42.5, "block",
-  "deadlift", "bar", 10L, NA, NA, 
-  "deadlift", "light", 8L, 40, NA, 
-  "deadlift", "medium", 6L, 60, NA, 
-  "deadlift", "heavy_1", 3L, 70, "tried 80 and it wouldn't move at all :(",
-  "deadlift", "heavy_2", 3L, 75, NA,
-  "deadlift", "heavy_3", 2L, 80, NA
+  ~lift,        ~set,      ~reps, ~weight, ~note,
+  "squat",      "bar",       10L, 20,      NA, 
+  "squat",      "light",      8L, 40,      NA, 
+  "squat",      "moderate_6", 6L, 50,      NA, 
+  "squat",      "moderate_3", 3L, 50,      NA, 
+  "squat",      "heavy_1",    3L, 60,      NA,
+  "squat",      "heavy_2",    3L, 65,      NA,
+  "squat",      "heavy_3",    3L, 67.5,    NA,
+  "benchpress", "bar",       10L, 20,      NA, 
+  "benchpress", "light",      8L, NA,      NA, 
+  "benchpress", "moderate_6", 6L, 32.5,    NA, 
+  "benchpress", "moderate_3", 3L, 32.5,    NA, 
+  "benchpress", "heavy_1",    3L, 40,      NA,
+  "benchpress", "heavy_2",    3L, 40,      NA,
+  "benchpress", "heavy_3",    2L, 42.5,    NA
 )
 
+# NOTE: WEEK 2: BENCHPRESS AND DEADLIFT
+# fmt: skip
+latest_lifts <- tibble::tribble(
+  ~lift,        ~set,      ~reps, ~weight, ~note,
+  "benchpress", "bar",       10L, 20,      NA, 
+  "benchpress", "light",      8L, 25,      NA, 
+  "benchpress", "moderate_6", 6L, 30,      NA, 
+  "benchpress", "moderate_3", 3L, 35,      NA, 
+  "benchpress", "heavy_1",    3L, 40,      NA,
+  "benchpress", "heavy_2",    3L, 40,      NA,
+  "benchpress", "heavy_3",    2L, 40,      NA,
+  "deadlift",   "bar",       10L, 20,      NA, 
+  "deadlift",   "light",      8L, 40,      NA, 
+  "deadlift",   "moderate_6", 6L, 50,      NA, 
+  "deadlift",   "moderate_3", 3L, 65,      NA, 
+  "deadlift",   "heavy_1",    3L, 75,      NA,
+  "deadlift",   "heavy_2",    3L, 80,      NA,
+  "deadlift",   "heavy_3",    3L, 80,      NA
+)
+
+# NOTE: WEEK 3: DEADLIFT AND SQUAT
+# fmt: skip
+latest_lifts <- tibble::tribble(
+  ~lift,      ~set,      ~reps, ~weight, ~note,
+  "deadlift", "bar",       10L, NA,      NA, 
+  "deadlift", "light",      8L, 40,      NA, 
+  "deadlift", "moderate_6", 6L, 50,      NA, 
+  "deadlift", "moderate_3", 3L, 50,      NA, 
+  "deadlift", "heavy_1",    3L, 70,      NA,
+  "deadlift", "heavy_2",    3L, 75,      NA,
+  "deadlift", "heavy_3",    2L, 80,      NA,
+  "squat",    "bar",       10L, 20,      NA, 
+  "squat",    "light",      8L, 40,      NA, 
+  "squat",    "moderate_6", 6L, 50,      NA, 
+  "squat",    "moderate_3", 3L, 50,      NA, 
+  "squat",    "heavy_1",    3L, 60,      NA,
+  "squat",    "heavy_2",    3L, 65,      NA,
+  "squat",    "heavy_3",    3L, 67.5,    NA
+)
+
+# combine with previous data
 latest_data <- cbind(date = as.Date(date), latest_lifts, cycle_day = cycle_day)
 previous_data <- read_csv("powerlifting_tracker.csv", col_types = "Dccidci")
 lifting_data <- rbind(previous_data, latest_data)
 
 # append latest data to csv
 write_csv(latest_data, "powerlifting_tracker.csv", na = "", append = TRUE)
+
+# one-time fix to change medium to moderate_6
+# latest_data_csv <- read_csv("powerlifting_tracker.csv", col_types = "Dccidci")
+# latest_data_csv |>
+#   mutate(set = replace_when(set, set == "medium" ~ "moderate_6")) |>
+#   write_csv("powerlifting_tracker.csv", na = "")
 
 # create and save plot
 plot_data <- prep_data_for_plot(lifting_data)

@@ -14,7 +14,15 @@ prep_data_for_plot <- function(data) {
     mutate(
       set = factor(
         set,
-        levels = c("bar", "light", "medium", "heavy_1", "heavy_2", "heavy_3")
+        levels = c(
+          "bar",
+          "light",
+          "moderate_6",
+          "moderate_3",
+          "heavy_1",
+          "heavy_2",
+          "heavy_3"
+        )
       )
     )
 }
@@ -23,7 +31,8 @@ create_powerlifting_plot <- function(data) {
   set_colours <- c(
     bar = "#6AD400",
     light = "#00D46A",
-    medium = "#D46A00",
+    moderate_6 = "#D46A00",
+    moderate_3 = "#0000D4",
     heavy_1 = "#006AD4",
     heavy_2 = "#6A00D4",
     heavy_3 = "#D4006A"
@@ -38,7 +47,8 @@ create_powerlifting_plot <- function(data) {
       subtitle = "Weight (kg) lifted in each set (reps)<br>
       **<span style = 'color:#6AD400;'>bar (10)</span>**, 
       **<span style = 'color:#00D46A;'>light (8)</span>**, 
-      **<span style = 'color:#D46A00;'>medium (6)</span>**, 
+      **<span style = 'color:#D46A00;'>moderate (6)</span>**, 
+      **<span style = 'color:#0000D4;'>moderate (3)</span>**, 
       **<span style = 'color:#006AD4;'>heavy 1 (3)</span>**, 
       **<span style = 'color:#6A00D4;'>heavy 2 (3)</span>**, 
       **<span style = 'color:#D4006A;'>heavy 3 (3)</span>**",
@@ -70,7 +80,7 @@ create_powerlifting_plot <- function(data) {
         lineheight = 1.7,
         halign = 0.5
       ),
-      plot.margin = margin(rep(24, 4))
+      plot.margin = margin(24, 24, 24, 24)
     )
 }
 
