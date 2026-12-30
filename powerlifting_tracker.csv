@@ -1319,17 +1319,31 @@ date,lift,set,reps,weight,note,cycle_day
 2026-10-28,deadlift,heavy_1,3,90,,19
 2026-10-28,deadlift,heavy_2,3,90,pb reps at this weight,19
 2026-10-28,deadlift,heavy_3,3,,tried for one re at 95 but wouldn't budge,19
-2026-11-09,deadlift,bar,10,20,RDL,6
-2026-11-09,deadlift,light,8,40,,6
-2026-11-09,deadlift,moderate_6,6,60,,6
-2026-11-09,deadlift,moderate_3,3,75,,6
-2026-11-09,deadlift,heavy_1,3,90,,6
-2026-11-09,deadlift,heavy_2,3,90,,6
-2026-11-09,deadlift,heavy_3,3,90,pb,6
-2026-11-09,squat,bar,10,20,,6
-2026-11-09,squat,light,8,35,,6
-2026-11-09,squat,moderate_6,6,42.5,,6
-2026-11-09,squat,moderate_3,3,52.5,,6
-2026-11-09,squat,heavy_1,3,60,,6
-2026-11-09,squat,heavy_2,3,62.5,,6
-2026-11-09,squat,heavy_3,3,62.5,,6
+2026-11-04,deadlift,bar,10,20,RDL,6
+2026-11-04,deadlift,light,8,40,,6
+2026-11-04,deadlift,moderate_6,6,60,,6
+2026-11-04,deadlift,moderate_3,3,75,,6
+2026-11-04,deadlift,heavy_1,3,90,,6
+2026-11-04,deadlift,heavy_2,3,90,,6
+2026-11-04,deadlift,heavy_3,3,90,pb,6
+2026-11-04,squat,bar,10,20,,6
+2026-11-04,squat,light,8,35,,6
+2026-11-04,squat,moderate_6,6,42.5,,6
+2026-11-04,squat,moderate_3,3,52.5,,6
+2026-11-04,squat,heavy_1,3,60,,6
+2026-11-04,squat,heavy_2,3,62.5,,6
+2026-11-04,squat,heavy_3,3,62.5,,6
+2026-11-11,squat,bar,10,20,,8
+2026-11-11,squat,light,8,35,,8
+2026-11-11,squat,moderate_6,6,45,,8
+2026-11-11,squat,moderate_3,3,57.5,,8
+2026-11-11,squat,heavy_1,2,67.5,,8
+2026-11-11,squat,heavy_2,2,67.5,,8
+2026-11-11,squat,heavy_3,2,70,pre for comp,8
+2026-11-11,benchpress,bar,10,20,,8
+2026-11-11,benchpress,light,8,25,,8
+2026-11-11,benchpress,moderate_6,6,30,,8
+2026-11-11,benchpress,moderate_3,3,35,,8
+2026-11-11,benchpress,heavy_1,2,40,prep for comp,8
+2026-11-11,benchpress,heavy_2,1,42.5,,8
+2026-11-11,benchpress,heavy_3,2,40,,8
