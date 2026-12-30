@@ -4,11 +4,11 @@ library(ragg)
 source("powerlifting_helpers.R")
 
 # TODO: update date
-date <- "2026-10-07"
+date <- "2026-10-14"
 
 # TODO: update start_date if needed
 # To keep track of effect of menstrual cycle on lifts
-start_date <- as.Date("2026-09-15")
+start_date <- as.Date("2026-10-10")
 cycle_day <- as.numeric(as.Date(date) - start_date) + 1
 
 # TODO: update weight and maybe reps and note
@@ -60,17 +60,17 @@ latest_lifts <- tibble::tribble(
   "deadlift", "bar",       10L, 20,      "RDL", 
   "deadlift", "light",      8L, 40,      NA, 
   "deadlift", "moderate_6", 6L, 55,      NA, 
-  "deadlift", "moderate_3", 3L, 70,      "pause", 
-  "deadlift", "heavy_1",    3L, 80,      "pause",
-  "deadlift", "heavy_2",    3L, 85,      "pause",
-  "deadlift", "heavy_3",    8L, 85,      "negligible pause",
+  "deadlift", "moderate_3", 3L, 70,      NA, 
+  "deadlift", "heavy_1",    3L, 85,      NA,
+  "deadlift", "heavy_2",    3L, 85,      NA,
+  "deadlift", "heavy_3",    8L, 90,      NA,
   "squat",    "bar",       10L, 20,      NA, 
   "squat",    "light",      8L, 35,      NA, 
-  "squat",    "moderate_6", 6L, 45,      NA, 
-  "squat",    "moderate_3", 3L, 55,      NA, 
-  "squat",    "heavy_1",    3L, 60,      "missed depth",
-  "squat",    "heavy_2",    3L, 60,      NA,
-  "squat",    "heavy_3",    3L, 60,      "missed depth"
+  "squat",    "moderate_6", 6L, 42.5,    "worked well to drop a bit on earlier sets", 
+  "squat",    "moderate_3", 3L, 52.5,    NA, 
+  "squat",    "heavy_1",    3L, 60,      "missed depth on first rep",
+  "squat",    "heavy_2",    3L, 60,      "hit depth",
+  "squat",    "heavy_3",    3L, 60,      "hit depth - weight on heavies felt easy"
 )
 
 # combine with previous data
