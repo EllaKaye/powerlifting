@@ -1207,3 +1207,17 @@ date,lift,set,reps,weight,note,cycle_day
 2026-07-29,benchpress,heavy_1,3,37.5,,29
 2026-07-29,benchpress,heavy_2,2,37.5,,29
 2026-07-29,benchpress,heavy_3,3,37,,29
+2026-08-05,benchpress,bar,10,20,,14
+2026-08-05,benchpress,light,8,25,,14
+2026-08-05,benchpress,moderate_6,6,30,,14
+2026-08-05,benchpress,moderate_3,3,35,,14
+2026-08-05,benchpress,heavy_1,3,40,,14
+2026-08-05,benchpress,heavy_2,3,40,,14
+2026-08-05,benchpress,heavy_3,3,40,,14
+2026-08-05,deadlift,bar,10,20,,14
+2026-08-05,deadlift,light,8,40,,14
+2026-08-05,deadlift,moderate_6,6,50,,14
+2026-08-05,deadlift,moderate_3,3,60,pause,14
+2026-08-05,deadlift,heavy_1,3,70,pause,14
+2026-08-05,deadlift,heavy_2,3,75,pause,14
+2026-08-05,deadlift,heavy_3,3,75,pause,14
