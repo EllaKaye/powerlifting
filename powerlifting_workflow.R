@@ -4,11 +4,11 @@ library(ragg)
 source("powerlifting_helpers.R")
 
 # TODO: update date
-date <- "2026-10-28"
+date <- "2026-11-09"
 
 # TODO: update start_date if needed
 # To keep track of effect of menstrual cycle on lifts
-start_date <- as.Date("2026-10-10")
+start_date <- as.Date("2026-11-04")
 cycle_day <- as.numeric(as.Date(date) - start_date) + 1
 
 # TODO: update weight and maybe reps and note
@@ -46,7 +46,7 @@ latest_lifts <- tibble::tribble(
   "benchpress", "heavy_3",    2L, 40,      NA,
   "deadlift",   "bar",       10L, 20,      "RDL", 
   "deadlift",   "light",      8L, 40,      NA, 
-  "deadlift",   "moderate_6", 6L, 69,      NA, 
+  "deadlift",   "moderate_6", 6L, 60,      NA, 
   "deadlift",   "moderate_3", 3L, 75,      NA, 
   "deadlift",   "heavy_1",    3L, 90,      NA,
   "deadlift",   "heavy_2",    3L, 90,      "pb reps at this weight",
@@ -59,18 +59,18 @@ latest_lifts <- tibble::tribble(
   ~lift,      ~set,      ~reps, ~weight, ~note,
   "deadlift", "bar",       10L, 20,      "RDL", 
   "deadlift", "light",      8L, 40,      NA, 
-  "deadlift", "moderate_6", 6L, 55,      NA, 
-  "deadlift", "moderate_3", 3L, 70,      NA, 
-  "deadlift", "heavy_1",    3L, 85,      NA,
-  "deadlift", "heavy_2",    3L, 85,      NA,
-  "deadlift", "heavy_3",    8L, 90,      NA,
+  "deadlift", "moderate_6", 6L, 60,      NA, 
+  "deadlift", "moderate_3", 3L, 75,      NA, 
+  "deadlift", "heavy_1",    3L, 90,      "pb",
+  "deadlift", "heavy_2",    3L, 90,      "pb",
+  "deadlift", "heavy_3",    3L, 90,      "pb",
   "squat",    "bar",       10L, 20,      NA, 
   "squat",    "light",      8L, 35,      NA, 
-  "squat",    "moderate_6", 6L, 42.5,    "worked well to drop a bit on earlier sets", 
+  "squat",    "moderate_6", 6L, 42.5,    NA, 
   "squat",    "moderate_3", 3L, 52.5,    NA, 
-  "squat",    "heavy_1",    3L, 60,      "missed depth on first rep",
-  "squat",    "heavy_2",    3L, 60,      "hit depth",
-  "squat",    "heavy_3",    3L, 60,      "hit depth - weight on heavies felt easy"
+  "squat",    "heavy_1",    3L, 60,      NA,
+  "squat",    "heavy_2",    3L, 62.5,    NA,
+  "squat",    "heavy_3",    3L, 62.5,    NA
 )
 
 # combine with previous data
