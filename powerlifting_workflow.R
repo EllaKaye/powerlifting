@@ -4,11 +4,11 @@ library(ragg)
 source("powerlifting_helpers.R")
 
 # TODO: update date
-date <- "2026-08-26"
+date <- "2026-09-16"
 
 # TODO: update start_date if needed
 # To keep track of effect of menstrual cycle on lifts
-start_date <- as.Date("2026-08-19")
+start_date <- as.Date("2026-09-15")
 cycle_day <- as.numeric(as.Date(date) - start_date) + 1
 
 # TODO: update weight and maybe reps and note
@@ -42,8 +42,8 @@ latest_lifts <- tibble::tribble(
   "benchpress", "moderate_6", 6L, 30,      NA, 
   "benchpress", "moderate_3", 3L, 35,      NA, 
   "benchpress", "heavy_1",    3L, 40,      NA,
-  "benchpress", "heavy_2",    2L, 40,      "failed 3rd rep",
-  "benchpress", "heavy_3",    2L, 40,      "failed 3rd rep",
+  "benchpress", "heavy_2",    2L, 40,      NA,
+  "benchpress", "heavy_3",    2L, 40,      NA,
   "deadlift",   "bar",       10L, 20,      "RDL", 
   "deadlift",   "light",      8L, 40,      NA, 
   "deadlift",   "moderate_6", 6L, 55,      NA, 
