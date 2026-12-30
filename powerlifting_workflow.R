@@ -20,7 +20,7 @@ latest_lifts <- tibble::tribble(
   "squat",      "bar",       10L, 20,      NA, 
   "squat",      "light",      8L, 40,      NA, 
   "squat",      "moderate_6", 6L, 50,      NA, 
-  "squat",      "moderate_3", 3L, 50,      NA, 
+  "squat",      "moderate_3", 3L, 60,      NA, 
   "squat",      "heavy_1",    1L, 65,      NA,
   "squat",      "heavy_2",    1L, 67.5,    NA,
   "squat",      "heavy_3",    2L, 70,      NA,
