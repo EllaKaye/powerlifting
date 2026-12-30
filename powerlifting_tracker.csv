@@ -1277,3 +1277,17 @@ date,lift,set,reps,weight,note,cycle_day
 2026-09-23,squat,heavy_1,3,60,missed depth,9
 2026-09-23,squat,heavy_2,3,60,,9
 2026-09-23,squat,heavy_3,3,60,missed depth,9
+2026-10-07,benchpress,bar,10,15,,23
+2026-10-07,benchpress,light,8,22.5,,23
+2026-10-07,benchpress,moderate_6,6,30,,23
+2026-10-07,benchpress,moderate_3,3,35,,23
+2026-10-07,benchpress,heavy_1,1,40,failed 2nd rep,23
+2026-10-07,benchpress,heavy_2,3,37.5,,23
+2026-10-07,benchpress,heavy_3,3,37.5,,23
+2026-10-07,deadlift,bar,10,20,RDL,23
+2026-10-07,deadlift,light,8,40,,23
+2026-10-07,deadlift,moderate_6,6,55,,23
+2026-10-07,deadlift,moderate_3,3,70,,23
+2026-10-07,deadlift,heavy_1,3,80,,23
+2026-10-07,deadlift,heavy_2,3,80,weight fine but taking it a bit easier after failed bench,23
+2026-10-07,deadlift,heavy_3,3,80,,23

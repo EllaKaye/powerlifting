@@ -4,7 +4,7 @@ library(ragg)
 source("powerlifting_helpers.R")
 
 # TODO: update date
-date <- "2026-09-23"
+date <- "2026-10-07"
 
 # TODO: update start_date if needed
 # To keep track of effect of menstrual cycle on lifts
@@ -41,16 +41,16 @@ latest_lifts <- tibble::tribble(
   "benchpress", "light",      8L, 22.5,    NA, 
   "benchpress", "moderate_6", 6L, 30,      NA, 
   "benchpress", "moderate_3", 3L, 35,      NA, 
-  "benchpress", "heavy_1",    3L, 40,      NA,
-  "benchpress", "heavy_2",    2L, 40,      NA,
-  "benchpress", "heavy_3",    2L, 40,      NA,
+  "benchpress", "heavy_1",    1L, 40,      "failed 2nd rep",
+  "benchpress", "heavy_2",    3L, 37.5,      NA,
+  "benchpress", "heavy_3",    3L, 37.5,      NA,
   "deadlift",   "bar",       10L, 20,      "RDL", 
   "deadlift",   "light",      8L, 40,      NA, 
   "deadlift",   "moderate_6", 6L, 55,      NA, 
-  "deadlift",   "moderate_3", 3L, 70,      "pause", 
-  "deadlift",   "heavy_1",    3L, 80,      "pause",
-  "deadlift",   "heavy_2",    3L, 80,      "pause",
-  "deadlift",   "heavy_3",    3L, NA,      "pause"
+  "deadlift",   "moderate_3", 3L, 70,      NA, 
+  "deadlift",   "heavy_1",    3L, 80,      NA,
+  "deadlift",   "heavy_2",    3L, 80,      "weight fine but taking it a bit easier after failed bench",
+  "deadlift",   "heavy_3",    3L, 80,      NA
 )
 
 # NOTE: WEEK 3: DEADLIFT AND SQUAT
