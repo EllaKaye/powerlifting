@@ -28,6 +28,13 @@ prep_data_for_plot <- function(data) {
 }
 
 create_powerlifting_plot <- function(data) {
+  # squat_annotations <- data.frame(
+  #   lift = factor("squat", levels = c("squat", "benchpress", "deadlift")),
+  #   date = as.Date("2026-12-16"),
+  #   weight = 80,
+  #   label = "Tempo"
+  # )
+
   set_colours <- c(
     bar = "#6AD400",
     light = "#00D46A",
@@ -42,6 +49,11 @@ create_powerlifting_plot <- function(data) {
     geom_line() +
     geom_point() +
     facet_wrap(~lift, ncol = 1, strip.position = "top", scale = "free_y") +
+    # geom_text(
+    #   data = squat_annotations,
+    #   aes(x = date, y = weight, label = label),
+    #   inherit.aes = FALSE
+    # ) +
     labs(
       title = "Powerlifting Progress Tracker",
       subtitle = "Weight (kg) lifted in each set (reps)<br>
