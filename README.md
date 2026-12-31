@@ -12,8 +12,8 @@ e.g. if only a pink point is shown for **heavy**, that means that I did all thre
 In **July 2023** I started powerlifting, at my fabulous local gym, [The Project PT](https://www.theprojectpt.com). 
 
 Around **September 2024**, I decided to make a concerted effort to improve.
-I go once a week to powerlifting class, where we generally do the same lifts/sets/reps every time (though sometimes skip a set depending on timing and how I'm feeling that day, and sometimes the 2nd and/or 3rd heavy set may only be one or two reps, depending on if I'm pushing my weights).
-It's been really gratifying to see my improvement.
+I started going once a week to powerlifting class, where we generally do the same lifts/sets/reps every time (though sometimes skip a set depending on timing and how I'm feeling that day, and sometimes the 2nd and/or 3rd heavy set may only be one or two reps, depending on if I'm pushing my weights).
+It's really gratifying to see my improvement!
 
 At the end of **June 2025** I injured my back on a heavy squat and had to take a break for a month then work my way back up.
 
@@ -25,13 +25,13 @@ For about four months, we followed a [block-peridisation programme](block_period
 
 **2026** saw big changes to powerlifting at The Project PT. 
 They redesigned the way that they run powerlifting classes.
-Instead of all three lifts each week, we only to do, with an additional moderate/heavy set of three reps. This, along with more rest between sets, is to help us lift heavier.
+Instead of all three lifts each week, we only to do two, with an additional moderate/heavy set of three reps. This, along with more rest between sets, is to help us lift heavier.
 
-2026 also saw the start of powerlifting meets there. I took part in June and November and set new PBs at each (see below). From **July 2026** I was able to return to powerlifting class most weeks. I also realised, in preparation for the June meet, 
+2026 also saw the start of Project PT powerlifting meets. I took part in June and November and set new PBs at each (see below). From **July 2026** I was able to return to powerlifting class most weeks. I also realised, in preparation for the June meet, 
 that my squat technique had been lacking before then - I wasn't hitting depth. 
 So, I dropped my weight to focus on that. 
 From the plot, it looks like I haven't made much progress in squat since early 2025,
-but that's not really the case. 
+but that's not actually the case. 
 
 ## Powerlifting meets
 
@@ -40,19 +40,25 @@ based on the target for the final attempt.
 
 Here are the best lifts from the meets (in **bold** if a personal best at the time):
 
-| date       | lift       | weight (kg) | notes |
-|------------|------------|-------------|-------|
-| 2026-06-28 | squat      | **72**      |       |
-| 2026-06-28 | benchpress | **45**      |       |
-| 2026-06-28 | deadlift   | **100**     | Woo hoo!      |
-| 2026-11-22 | squat      | **72**      | Was aiming for 75kg, but missed depth on first two attempts, so lowered target to at least get PB on final attempt | 
-| 2026-11-22 | benchpress | 43.5        | Failed 46kg on 3rd attempt |
-| 2026-11-22 | deadlift   | **105**     |       |
+**June 28th, 2026:**
 
-Full lifts at meets:
+| lift       | weight (kg) | notes    |
+|------------|-------------|----------|
+| squat      | **72**      |          |
+| benchpress | **45**      |          |
+| deadlift   | **100**     | Woo hoo! |
 
-- [2026-06-28](meets/powerlifting-meet-2026-06-28.csv)
-- [2026-11-22](meets/powerlifting-meet-2026-11-22.csv)
+[All lifts](meets/powerlifting-meet-2026-06-28.csv)
+
+**November 22nd, 2026:**
+
+| lift       | weight (kg) | notes |
+|------------|-------------|-------|
+| squat      | **73**      | Was aiming for 75kg, but missed depth on first two attempts, so lowered target to at least get PB on final attempt | 
+| benchpress | 43.5        | Failed 46kg on 3rd attempt |
+| deadlift   | **105**     |       |
+
+[All lifts](meets/powerlifting-meet-2026-11-22.csv)
 
 ## One-rep max (pre-2026)
 
